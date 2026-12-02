@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local runtime data
+.env
+backend/.env
+backend/.secret_key
+backend/iso.db
+backend/iso.db-shm
+backend/iso.db-wal
+backend/uploads/
+backend/reports/
+backend/backups/
+backend/logs/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+.vercel
+.env*

@@ -1,0 +1,17 @@
+.git
+.gitignore
+frontend/node_modules
+frontend/dist
+backend/__pycache__
+backend/.env
+backend/.secret_key
+backend/iso.db
+backend/iso.db-shm
+backend/iso.db-wal
+backend/uploads
+backend/reports
+backend/backups
+backend/logs
+backend/generated_evidence_it
+*.pyc
+*.pyo

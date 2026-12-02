@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastapi",
+  "functions": {
+    "app.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{backend/iso.db,backend/iso.db-shm,backend/iso.db-wal,backend/backups/**,backend/uploads/**,backend/logs/**,backend/reports/**,backend/generated_evidence_it/**,backend/.secret_key,backend/.env,frontend/node_modules/**,frontend/dist/**}"
+    }
+  }
+}

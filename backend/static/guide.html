@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="/zu-crest.png">
+<title>كتاب تعليمات التدقيق الداخلي — جامعة الزرقاء | ISO 21001:2025</title>
+<meta name="description" content="كتاب تعليمات التدقيق الداخلي - جامعة الزرقاء - وفق ISO 21001:2025 - نسخة رسمية للاعتماد">
+<style>
+  :root{
+    --navy:#1c3557; --navy-2:#2a4d7d; --gold:#c9a227; --ink:#1d2733; --muted:#5c6a7a;
+    --line:#d9e1ea; --soft:#f3f6fa; --paper:#ffffff; --accent:#eef3f9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI","Tahoma","Noto Kufi Arabic","Arial",sans-serif;color:var(--ink);background:#fff;line-height:1.85}
+  .page{max-width:900px;margin:0 auto 48px;padding:28px 20px 0}
+  /* ===== Cover ===== */
+  .cover{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 78%,#3a5f92 100%);color:#fff;border-radius:16px;padding:44px 34px 36px;position:relative;overflow:hidden}
+  .cover::after{content:"";position:absolute;inset:0;background:radial-gradient(560px 240px at 12% -10%,rgba(201,162,39,.22),transparent 65%)}
+  .cover>*{position:relative;z-index:1}
+  .cover .uni{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .seal{width:56px;height:56px;border-radius:50%;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;letter-spacing:.5px;flex:none;overflow:hidden;padding:2px;box-shadow:0 4px 12px rgba(0,0,0,.22)}
+  .seal img{width:100%;height:100%;object-fit:contain;display:block}
+  .cover h1{font-size:1.72rem;margin:18px 0 6px;line-height:1.45}
+  .cover .sub{color:#dbe6f5;font-size:1.03rem}
+  .pill{display:inline-block;margin-top:18px;background:rgba(201,162,39,.18);border:1px solid rgba(201,162,39,.55);color:#f3df9a;border-radius:999px;padding:4px 16px;font-size:.85rem}
+  .gold-rule{height:3px;width:110px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px;margin-top:20px}
+  .meta-band{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .meta-band span{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:5px 14px;font-size:.8rem;color:#e8eef7}
+  .printbar{display:flex;justify-content:flex-start;gap:10px;margin:14px 0 0}
+  .printbar button{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:9px;padding:7px 18px;font-family:inherit;font-size:.88rem;cursor:pointer}
+  .printbar button:hover{background:var(--accent)}
+  /* ===== Sections ===== */
+  section.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 26px 22px;margin-top:22px}
+  .sec-head{display:flex;align-items:flex-start;gap:14px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:16px}
+  .num{flex:none;width:42px;height:42px;border-radius:10px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem}
+  .sec-head h2{margin:4px 0 2px;font-size:1.22rem;color:var(--navy)}
+  .sec-head .kick{color:var(--muted);font-size:.83rem}
+  h3.unit{margin:22px 0 10px;font-size:1.05rem;color:var(--navy);display:flex;align-items:center;gap:10px}
+  h3.unit::after{content:"";height:2px;flex:1;background:linear-gradient(90deg,var(--line),transparent);border-radius:1px}
+  ul.clean{margin:0;padding-inline-start:22px}
+  ul.clean li{margin:6px 0}
+  ul.clean li::marker{color:var(--gold)}
+  .lead{color:var(--muted);font-size:.95rem;margin:0 0 12px}
+  /* ===== Steps ===== */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .step{background:var(--soft);border:1px solid var(--line);border-radius:11px;padding:14px 14px 12px}
+  .step b{display:flex;align-items:center;gap:8px;color:var(--navy);font-size:.95rem}
+  .step i{font-style:normal;display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-size:.78rem;flex:none}
+  .step p{margin:6px 0 0;font-size:.85rem;color:var(--muted)}
+  /* ===== Tables ===== */
+  .tw{overflow-x:auto;border:1px solid var(--line);border-radius:11px}
+  table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+  thead th{background:var(--navy);color:#fff;text-align:right;padding:10px 12px;font-size:.9rem;white-space:nowrap}
+  tbody td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+  tbody tr:nth-child(even){background:var(--soft)}
+  td .item{font-weight:700;color:var(--navy)}
+  td ul{margin:0;padding-inline-start:18px}
+  td ul li{margin:3px 0}
+  .ev{color:#2e5e37}
+  /* ===== Report form ===== */
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:11px;overflow:hidden;min-width:320px}
+  .fcell{padding:9px 14px;border-top:1px solid var(--line);font-size:.9rem;display:flex;gap:8px;align-items:baseline}
+  .fcell:nth-child(odd){border-inline-end:1px solid var(--line)}
+  .fcell b{color:var(--navy);white-space:nowrap;font-size:.85rem}
+  .frow{padding:9px 14px;border-top:1px solid var(--line);font-size:.9rem}
+  .frow b{color:var(--navy);font-size:.85rem}
+  .blank{color:#aab6c4;letter-spacing:1px}
+  .dots{border-bottom:1px dashed #aab6c4;min-width:60px;flex:1;height:1em}
+  .line-gap{display:flex;flex-direction:column;gap:16px;margin-top:8px}
+  .line-gap span{border-bottom:1px dotted #9fb0c1;height:18px}
+  .sig-row{display:flex;justify-content:space-between;gap:10px}
+  .eyes{font-size:.6rem;display:inline-flex;gap:2px;margin-inline-start:4px;vertical-align:middle}
+  .eyes i{font-style:normal;width:9px;height:9px;border-radius:2px;background:var(--navy);opacity:.35}
+  .eyes.full i{opacity:1}
+  /* footer */
+  footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:34px}
+  footer .warn{color:#8a6d1f;background:#fdf7e3;border:1px solid #f0e2b6;border-radius:8px;padding:8px 14px;display:inline-block;margin-top:10px;text-align:right}
+  /* print */
+  @media print{
+    .printbar{display:none}
+    section.card{break-inside:avoid;page-break-inside:avoid;border-color:#bbb}
+    body{background:#fff}
+    .cover{border-radius:0}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ============ COVER ============ -->
+  <header class="cover">
+    <div class="uni"><span class="seal"><img src="/zu-crest.png" alt="شعار جامعة الزرقاء"></span><strong>جامعة الزرقاء</strong></div>
+    <h1>كتاب تعليمات التدقيق الداخلي</h1>
+    <div class="sub">وفق مقياس المؤسسات التعليمية والبرامج التعليمية <bdi>ISO 21001</bdi> — نسخة رسمية للاعتماد</div>
+    <span class="pill">المرجع: <bdi>ISO 21001:2025</bdi></span>
+    <div class="gold-rule"></div>
+    <div class="meta-band">
+      <span>الإصدار الرسمي</span>
+      <span>10 صفحات</span>
+      <span>قوائم فحص لـ 8 جهات</span>
+      <span>نموذج تقرير تدقيق مرفق</span>
+    </div>
+  </header>
+  <div class="printbar"><button onclick="window.print()">🖨️ طباعة / حفظ PDF</button></div>
+
+  <!-- ============ أولاً ============ -->
+  <section class="card">
+    <div class="sec-head"><span class="num">01</span><div><h2>أولاً: ما هي تعليمات التدقيق الداخلي؟</h2><span class="kick">التعريف</span></div></div>
+    <p>تعليمات التدقيق الداخلي هي مجموعة من القواعد والإجراءات المنظمة التي تهدف إلى:</p>
+    <ul class="clean">
+      <li>تقييم مدى التزام الكليات والمراكز والوحدات بمعايير <bdi>ISO 21001:2025</bdi> وسياسات وإجراءات الجامعة.</li>
+      <li>التحقق من كفاءة وفاعلية العمليات الأكاديمية والإدارية.</li>
+      <li>دعم التحسين المستمر.</li>
+    </ul>
+  </section>
+
+  <!-- ============ ثانياً ============ -->
+  <section class="card">
+    <div class="sec-head"><span class="num">02</span><div><h2>ثانياً: الهدف من الدليل</h2><span class="kick">أهداف واضحة وقابلة للقياس</span></div></div>
+    <ul class="clean">
+      <li>توحيد منهجية التدقيق الداخلي في الجامعة.</li>
+      <li>ضمان تطبيق نظام إدارة المؤسسات التعليمية <bdi>ISO 21001</bdi>.</li>
+      <li>تمكين المدققين من طرح أسئلة دقيقة وطلب أدلة موضوعية.</li>
+      <li>تعزيز الشفافية والمساءلة والتحسين المستمر.</li>
+    </ul>
+  </section>
+
+  <!-- ============ ثالثاً ============ -->
+  <section class="card">
+    <div class="sec-head"><span class="num">03</span><div><h2>ثالثاً: المرجعيات المعتمدة</h2><span class="kick">ما يُدقَّق على أساسه</span></div></div>
+    <ul class="clean">
+      <li>قوائم الفحص المعتمدة لجميع الكليات والمراكز والوحدات.</li>
+      <li>نماذج الجودة <bdi>(QP)</bdi> وإجراءاتها.</li>
+      <li>دليل السياسات الشامل في جامعة الزرقاء.</li>
+    </ul>
+  </section>
+
+  <!-- ============ رابعاً ============ -->
+  <section class="card">
+    <div class="sec-head"><span class="num">04</span><div><h2>رابعاً: منهجية التدقيق الداخلي</h2><span class="kick">ست مراحل متسلسلة</span></div></div>
+    <div class="steps">
+      <div class="step"><b><i>1</i>التخطيط</b><p>إعداد خطة التدقيق السنوية وتحديد الجهات والمعايير.</p></div>
+      <div class="step"><b><i>2</i>التحضير</b><p>مراجعة السياسات والإجراءات والنماذج.</p></div>
+      <div class="step"><b><i>3</i>التنفيذ</b><p>طرح أسئلة التدقيق وجمع الأدلة.</p></div>
+      <div class="step"><b><i>4</i>التقييم</b><p>تحديد حالات المطابقة وعدم المطابقة وفرص التحسين.</p></div>
+      <div class="step"><b><i>5</i>التقرير</b><p>إعداد تقرير التدقيق.</p></div>
+      <div class="step"><b><i>6</i>المتابعة</b><p>متابعة الإجراءات التصحيحية والتحقق من فعاليتها.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ خامساً ============ -->
+  <section class="card">
+    <div class="sec-head"><span class="num">05</span><div><h2>خامساً: نموذج التدقيق العام (البنود المشتركة)</h2><span class="kick">يتحقق منه في كل جهة</span></div></div>
+    <div class="tw"><table>
+      <thead><tr><th style="min-width:150px">البند</th><th>أسئلة التدقيق</th><th style="min-width:170px">الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">الهيكل التنظيمي</span></td><td><ul><li>هل يوجد هيكل تنظيمي معتمد ومحدَّث؟</li><li>هل يوضح خطوط السلطة والمسؤوليات؟</li><li>هل يتم مراجعته وتعميمه دورياً؟</li></ul></td><td><ul class="ev"><li>نسخة الهيكل المعتمد</li><li>قرار الاعتماد</li><li>سجل التحديثات</li><li>تعميم داخلي</li></ul></td></tr>
+        <tr><td><span class="item">الوصف الوظيفي</span></td><td><ul><li>هل يوجد وصف وظيفي لكل موظف؟</li><li>هل يتوافق مع المهام الفعلية؟</li><li>هل يتم تحديثه بشكل دوري؟</li></ul></td><td><ul class="ev"><li>بطاقات الوصف الوظيفي</li><li>تواقيع الموظفين</li><li>سجل التحديث</li></ul></td></tr>
+        <tr><td><span class="item">ضبط الوثائق والسجلات</span></td><td><ul><li>هل يتم تطبيق إجراء ضبط الوثائق؟</li><li>هل يتم التحكم بالإصدارات؟</li><li>هل يتم أرشفة الوثائق وإتاحتها؟</li></ul></td><td><ul class="ev"><li>سجل الوثائق</li><li>سجل الإصدارات</li><li>طلبات تعديل الوثائق</li><li>نظام الأرشفة</li></ul></td></tr>
+        <tr><td><span class="item">الخطة الاستراتيجية</span></td><td><ul><li>هل توجد خطة استراتيجية معتمدة؟</li><li>هل تتماشى مع رؤية الجامعة؟</li><li>هل يتم تتبع تنفيذها؟</li></ul></td><td><ul class="ev"><li>وثيقة الخطة</li><li>تقارير متابعة</li><li>مؤشرات الأداء</li></ul></td></tr>
+        <tr><td><span class="item">مؤشرات الأداء</span></td><td><ul><li>هل توجد مؤشرات أداء واضحة؟</li><li>هل يتم قياسها وتحليلها دورياً؟</li><li>هل تُتخذ إجراءات بناءً على النتائج؟</li></ul></td><td><ul class="ev"><li>تقارير KPI</li><li>تحليل الأداء</li><li>خطط التحسين</li></ul></td></tr>
+        <tr><td><span class="item">تحليل SWOT</span></td><td><ul><li>هل تم إعداد تحليل SWOT؟</li><li>هل يتم تحديثه واستخدامه في التخطيط؟</li></ul></td><td><ul class="ev"><li>تقرير SWOT</li><li>محاضر الاجتماعات</li></ul></td></tr>
+        <tr><td><span class="item">إدارة المخاطر</span></td><td><ul><li>هل تم تحديد وتقييم المخاطر؟</li><li>هل توجد خطط معالجة ومراجعة دورية؟</li></ul></td><td><ul class="ev"><li>سجل المخاطر</li><li>خطة المعالجة</li><li>تقارير المراجعة</li></ul></td></tr>
+        <tr><td><span class="item">التدريب والكفاءة</span></td><td><ul><li>هل توجد خطة تدريب سنوية؟</li><li>هل يتم تنفيذها وتقييم أثرها؟</li></ul></td><td><ul class="ev"><li>خطة تدريب</li><li>سجلات حضور</li><li>تقارير التقييم</li></ul></td></tr>
+        <tr><td><span class="item">الشكاوى ورضا المستفيدين</span></td><td><ul><li>هل توجد آلية فعّالة للشكاوى؟</li><li>هل يتم تحليل الشكاوى وقياس رضا المستفيدين؟</li><li>هل تُنفّذ تحسينات؟</li></ul></td><td><ul class="ev"><li>نماذج الشكاوى</li><li>تقارير التحليل</li><li>استبانات الرضا</li></ul></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- ============ سادساً ============ -->
+  <section class="card">
+    <div class="sec-head"><span class="num">06</span><div><h2>سادساً: قوائم الفحص حسب الجهات</h2><span class="kick">بنود خاصة بكل جهة فوق البنود المشتركة</span></div></div>
+
+    <h3 class="unit">🏢 الكليات</h3>
+    <div class="tw"><table>
+      <thead><tr><th>البند</th><th>أسئلة التدقيق</th><th>الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">تصميم البرامج الدراسية</span></td><td><ul><li>هل توجد آلية لتصميم البرامج؟</li><li>هل يتم اعتماد وتحديث الخطط الدراسية؟</li></ul></td><td><ul class="ev"><li>ملفات البرامج</li><li>خطط دراسية معتمدة</li></ul></td></tr>
+        <tr><td><span class="item">الامتحانات والتقييم (C2)</span></td><td><ul><li>هل تُعد الامتحانات وتقييمها وفق النماذج المعتمدة (ZU/QP45F005 / ZU/QP45F006)؟</li><li>هل يتم تعبئة نماذج التقييم قبل 72 ساعة واعتمادها وتوثيقها؟</li><li>هل يتم تحليل النتائج ومخرجات التعلم؟</li></ul></td><td><ul class="ev"><li><b>نماذج التقييم المعتمدة قابلة للتنزيل:</b><br>
+          <a href="/api/templates/ZU-QP45F005-Paper-Exam-Form.docx/download" style="color:#c59b27;font-weight:700;text-decoration:underline">📥 نموذج تقييم امتحان ورقي (ZU/QP45F005)</a><br>
+          <a href="/api/templates/ZU-QP45F006-Electronic-Exam-Form.docx/download" style="color:#c59b27;font-weight:700;text-decoration:underline">📥 نموذج تقييم امتحان إلكتروني (ZU/QP45F006)</a><br>
+          <a href="/api/templates/ZU-QP45-Exam-Evaluation-Forms-EN.docx/download" style="color:#c59b27;font-weight:700;text-decoration:underline">📥 Forms (Paper & Electronic - English)</a>
+        </li><li>نماذج الامتحانات المقرة</li><li>تقارير تحليل النتائج</li></ul></td></tr>
+        <tr><td><span class="item">التعليم الإلكتروني</span></td><td><ul><li>هل يوجد نظام تعليم إلكتروني فعّال؟</li><li>هل يتم قياس استخدامه؟</li></ul></td><td><ul class="ev"><li>تقارير LMS</li><li>سجلات الاستخدام</li></ul></td></tr>
+        <tr><td><span class="item">متابعة الخريجين</span></td><td><ul><li>هل يتم متابعة الخريجين؟</li><li>هل تُستخدم النتائج للتحسين؟</li></ul></td><td><ul class="ev"><li>تقارير متابعة الخريجين</li><li>استبانات</li></ul></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="unit">📚 المكتبة</h3>
+    <div class="tw"><table>
+      <thead><tr><th>البند</th><th>أسئلة التدقيق</th><th>الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">نظام إدارة المكتبة</span></td><td><ul><li>هل يوجد نظام مكتبة فعّال؟</li><li>هل يتم تحديثه وصيانته؟</li></ul></td><td><ul class="ev"><li>نظام المكتبة</li><li>تقارير الاستخدام</li></ul></td></tr>
+        <tr><td><span class="item">الإعارة</span></td><td><ul><li>هل توجد إجراءات إعارة واضحة؟</li><li>هل يتم توثيق العمليات؟</li></ul></td><td><ul class="ev"><li>سجلات الإعارة</li></ul></td></tr>
+        <tr><td><span class="item">المصادر الإلكترونية</span></td><td><ul><li>هل يتم تحديث الاشتراكات وقواعد البيانات؟</li></ul></td><td><ul class="ev"><li>اشتراكات</li><li>تقارير التحديث</li></ul></td></tr>
+        <tr><td><span class="item">رضا المستفيدين</span><span class="eyes"><i></i><i></i></span></td><td><ul><li>هل يتم قياس رضا المستفيدين؟</li><li>هل تُحل الشكاوى؟</li></ul></td><td><ul class="ev"><li>اشتراكات<span class="eyes"><i></i><i></i></span></li><li>تقارير التحديث<span class="eyes"><i></i><i></i></span></li></ul></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="unit">💻 مركز الحاسوب</h3>
+    <div class="tw"><table>
+      <thead><tr><th>البند</th><th>أسئلة التدقيق</th><th>الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">سياسات تقنية المعلومات</span></td><td><ul><li>هل توجد سياسات IT معتمدة؟</li><li>هل يتم تطبيقها؟</li></ul></td><td><ul class="ev"><li>سياسات IT</li><li>تقارير الامتثال</li></ul></td></tr>
+        <tr><td><span class="item">أمن المعلومات</span></td><td><ul><li>هل تُطبّق ضوابط أمن المعلومات؟</li><li>هل تُراجع دورياً؟</li></ul></td><td><ul class="ev"><li>تقارير الأمن</li><li>سجلات الدخول</li></ul></td></tr>
+        <tr><td><span class="item">الدعم الفني</span></td><td><ul><li>هل يوجد نظام دعم فعّال؟</li><li>هل يتم قياس زمن الاستجابة؟</li></ul></td><td><ul class="ev"><li>سجل الطلبات</li><li>تقارير SLA <small>(وثائق رسمية تقيس أداء مزود الخدمة مقابل معايير محددة مسبقاً — مثل وقت التشغيل وسرعة الاستجابة ووقت الحل — مع العميل)</small></li></ul></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="unit">🩺 المركز الصحي</h3>
+    <div class="tw"><table>
+      <thead><tr><th>البند</th><th>أسئلة التدقيق</th><th>الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">السلامة الصحية</span></td><td><ul><li>هل تُطبَّق سياسات السلامة؟</li><li>هل تُراجع دورياً؟</li></ul></td><td><ul class="ev"><li>سياسات</li><li>تقارير التفتيش</li></ul></td></tr>
+        <tr><td><span class="item">مكافحة العدوى</span></td><td><ul><li>هل تُطبَّق إجراءات مكافحة العدوى؟</li><li>هل يتم تدريب الكادر؟</li></ul></td><td><ul class="ev"><li>سجلات التعقيم</li><li>سجلات التدريب</li></ul></td></tr>
+        <tr><td><span class="item">الطوارئ</span></td><td><ul><li>هل توجد خطة طوارئ؟</li><li>هل تُنفَّذ تدريبات؟</li></ul></td><td><ul class="ev"><li>خطة الطوارئ</li><li>سجلات التدريب</li></ul></td></tr>
+        <tr><td><span class="item">إدارة النفايات الطبية</span></td><td><ul><li>هل تُدار النفايات وفق المعايير؟</li></ul></td><td><ul class="ev"><li>سجلات التخلص</li><li>تقارير التفتيش</li></ul></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="unit">📝 القبول والتسجيل</h3>
+    <div class="tw"><table>
+      <thead><tr><th>البند</th><th>أسئلة التدقيق</th><th>الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">إجراءات القبول</span></td><td><ul><li>هل تتم وفق نماذج معتمدة؟</li><li>هل يتم تدقيق الطلبات؟</li></ul></td><td><ul class="ev"><li>نماذج القبول</li><li>ملفات الطلبة</li></ul></td></tr>
+        <tr><td><span class="item">حفظ السجلات</span></td><td><ul><li>هل تُحفظ الملفات بشكل آمن؟</li><li>هل توجد نسخ احتياطية؟</li></ul></td><td><ul class="ev"><li>ملفات الطلبة</li><li>سجلات الأرشفة</li></ul></td></tr>
+        <tr><td><span class="item">حماية البيانات</span></td><td><ul><li>هل تُطبَّق سياسات حماية البيانات؟</li></ul></td><td><ul class="ev"><li>سياسات</li><li>سجلات الصلاحيات</li></ul></td></tr>
+        <tr><td><span class="item">إصدار الوثائق</span></td><td><ul><li>هل يتم الإصدار وفق إجراءات معتمدة؟</li></ul></td><td><ul class="ev"><li>نماذج الإصدار</li><li>سجلات الطلبات</li></ul></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="unit">🛒 المشتريات</h3>
+    <div class="tw"><table>
+      <thead><tr><th>البند</th><th>أسئلة التدقيق</th><th>الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">سياسة المشتريات</span></td><td><ul><li>هل توجد سياسة مشتريات معتمدة؟</li><li>هل يتم الالتزام بها؟</li></ul></td><td><ul class="ev"><li>وثيقة السياسة</li><li>تقارير الامتثال</li></ul></td></tr>
+        <tr><td><span class="item">العطاءات</span></td><td><ul><li>هل تتم بشفافية؟</li><li>هل يتم التوثيق الكامل؟</li></ul></td><td><ul class="ev"><li>ملفات العطاءات</li><li>إعلانات</li></ul></td></tr>
+        <tr><td><span class="item">تقييم الموردين</span></td><td><ul><li>هل يتم تقييم الموردين دورياً؟</li></ul></td><td><ul class="ev"><li>نماذج التقييم</li><li>تقارير</li></ul></td></tr>
+        <tr><td><span class="item">الاستلام والفحص</span></td><td><ul><li>هل يتم فحص المواد المستلمة؟</li></ul></td><td><ul class="ev"><li>سجلات الاستلام</li><li>تقارير الفحص</li></ul></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="unit">🔬 البحث العلمي</h3>
+    <div class="tw"><table>
+      <thead><tr><th>البند</th><th>أسئلة التدقيق</th><th>الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">سياسات البحث</span></td><td><ul><li>هل توجد سياسات بحث علمي؟</li></ul></td><td><ul class="ev"><li>وثائق السياسات</li></ul></td></tr>
+        <tr><td><span class="item">دعم الباحثين</span></td><td><ul><li>هل يتم تقديم دعم وتمويل؟</li></ul></td><td><ul class="ev"><li>سجلات التمويل</li><li>خطط الدعم</li></ul></td></tr>
+        <tr><td><span class="item">أخلاقيات البحث</span></td><td><ul><li>هل توجد لجنة أخلاقيات؟</li><li>هل يتم اعتماد الدراسات؟</li></ul></td><td><ul class="ev"><li>موافقات أخلاقية</li></ul></td></tr>
+        <tr><td><span class="item">النشر العلمي</span></td><td><ul><li>هل تتم متابعة النشر؟</li></ul></td><td><ul class="ev"><li>تقارير النشر</li><li>قواعد بيانات</li></ul></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="unit">🏛️ ديوان الرئاسة</h3>
+    <div class="tw"><table>
+      <thead><tr><th>البند</th><th>أسئلة التدقيق</th><th>الأدلة المطلوبة</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">المراسلات</span></td><td><ul><li>هل يتم ضبط الصادر والوارد؟</li></ul></td><td><ul class="ev"><li>سجل المراسلات</li></ul></td></tr>
+        <tr><td><span class="item">الأرشفة</span></td><td><ul><li>هل يوجد نظام أرشفة فعّال؟</li></ul></td><td><ul class="ev"><li>نظام الأرشفة</li></ul></td></tr>
+        <tr><td><span class="item">أمن المعلومات</span></td><td><ul><li>هل يتم حماية المعلومات؟</li></ul></td><td><ul class="ev"><li>سياسات</li><li>تقارير الأمن</li></ul></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- ============ سابعاً ============ -->
+  <section class="card">
+    <div class="sec-head"><span class="num">07</span><div><h2>سابعاً: تقرير التدقيق الداخلي</h2><span class="kick">العناصر الإلزامية للتقرير</span></div></div>
+    <p class="lead">يجب أن يتضمن تقرير التدقيق العناصر الأربعة التالية:</p>
+    <div class="tw"><table>
+      <thead><tr><th style="min-width:60px">#</th><th>العنصر</th><th>الوصف</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="item">نقاط القوة</span></td><td>الممارسات المتميزة والالتزام العالي.</td></tr>
+        <tr><td>2</td><td><span class="item">حالات عدم المطابقة</span></td><td>وصف الحالة والمرجع والدليل.</td></tr>
+        <tr><td>3</td><td><span class="item">فرص التحسين</span></td><td>ملاحظات تطوير العمليات.</td></tr>
+        <tr><td>4</td><td><span class="item">التوصيات</span></td><td>إجراءات تصحيحية ووقائية وتحسينات مقترحة.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- ============ نموذج التقرير ============ -->
+  <section class="card" style="padding-top:30px">
+    <div class="sec-head"><span class="num">08</span><div><h2>نموذج تقرير التدقيق الداخلي</h2><span class="kick">وفق ISO 21001:2025</span></div></div>
+
+    <h3 class="unit" style="margin-top:6px">أولاً: البيانات العامة</h3>
+    <div class="form-grid">
+      <div class="fcell"><b>الجهة المدقق عليها</b><span class="dots"></span></div>
+      <div class="fcell"><b>رقم التقرير</b><span class="dots"></span></div>
+      <div class="fcell"><b>نوع التدقيق</b><span>☐ دوري &nbsp;&nbsp; ☐ متابعة &nbsp;&nbsp; ☐ خاص</span></div>
+      <div class="fcell"><b>تاريخ التدقيق</b><span class="dots"></span></div>
+      <div class="fcell"><b>اسم المدقق</b><span class="dots"></span></div>
+      <div class="fcell"><b>المعيار المرجعي</b><span><bdi>ISO 21001:2025</bdi></span></div>
+    </div>
+
+    <h3 class="unit">ثانياً: نطاق التدقيق</h3>
+    <div class="line-gap" style="max-width:640px"><span></span><span></span><span></span></div>
+
+    <h3 class="unit">ثالثاً: منهجية التدقيق</h3>
+    <p style="margin:0;color:var(--muted)">مراجعة الوثائق، المقابلات، الملاحظة، التحقق من التطبيق.</p>
+
+    <h3 class="unit">رابعاً: نقاط القوة</h3>
+    <div class="tw"><table style="min-width:400px">
+      <thead><tr><th style="min-width:60px">#</th><th rowspan="2" style="border-top:0">البند</th><th rowspan="2" style="border-top:0">الوصف</th></tr></thead>
+      <tbody><tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr><tr><td>4</td><td></td><td></td></tr><tr><td>5</td><td></td><td></td></tr></tbody>
+    </table></div>
+
+    <h3 class="unit">خامساً: حالات عدم المطابقة</h3>
+    <div class="tw"><table style="min-width:520px">
+      <thead><tr><th style="min-width:60px">#</th><th>البند</th><th>الوصف</th><th>المرجع</th><th>الدليل</th></tr></thead>
+      <tbody><tr><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table></div>
+
+    <h3 class="unit">سادساً: فرص التحسين</h3>
+    <div class="tw"><table style="min-width:460px">
+      <thead><tr><th style="min-width:60px">#</th><th>المجال</th><th>الملاحظة</th><th>الأثر</th></tr></thead>
+      <tbody><tr><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td></tr></tbody>
+    </table></div>
+
+    <h3 class="unit">سابعاً: التوصيات</h3>
+    <div class="tw"><table style="min-width:520px">
+      <thead><tr><th style="min-width:60px">#</th><th>التوصية</th><th>نوع الإجراء</th><th>المسؤول</th><th>المدة</th></tr></thead>
+      <tbody><tr><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td></tr></tbody>
+    </table></div>
+
+    <h3 class="unit">ثامناً: التقييم العام</h3>
+    <div class="form-grid">
+      <div class="fcell"><b>مستوى الالتزام</b><span>☐ ممتاز &nbsp; ☐ جيد جداً &nbsp; ☐ جيد &nbsp; ☐ ضعيف</span></div>
+      <div class="fcell"><b>مستوى المخاطر</b><span>☐ عالي &nbsp; ☐ متوسط &nbsp; ☐ منخفض</span></div>
+      <div class="fcell" style="grid-column:1 / -1"><b>نسبة الامتثال</b><span>......... %</span></div>
+    </div>
+
+    <h3 class="unit">تاسعاً: الخلاصة</h3>
+    <div class="line-gap" style="max-width:640px"><span></span><span></span><span></span><span></span><span></span></div>
+
+    <h3 class="unit">عاشراً: الاعتماد</h3>
+    <div class="tw"><table style="min-width:420px">
+      <thead><tr><th>السمت</th><th>التوقيع</th><th>التاريخ</th></tr></thead>
+      <tbody>
+        <tr><td><span class="item">المدقق</span></td><td></td><td></td></tr>
+        <tr><td><span class="item">رئيس الفريق</span></td><td></td><td></td></tr>
+        <tr><td><span class="item">ممثل الجهة</span></td><td></td><td></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <footer>
+    جامعة الزرقاء — كتاب تعليمات التدقيق الداخلي وفق <bdi>ISO 21001:2025</bdi> · نسخة رسمية للاعتماد
+    <div class="warn">⚠️ ملاحظة: التوثيق في بند «رضا المستفيدين» التابع لقائمة فحص «المكتبة» مكرر من بند «المصادر الإلكترونية» في النسخة الورقية الأصلية (علامة من مجموعتين ◪)، ويُرجى تصحيحه قبل اعتماد النسخة النهائية.</div>
+  </footer>
+</div>
+</body>
+</html>

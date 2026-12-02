@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: zu-iso-audit-system
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /
+    disk:
+      name: zu-iso-data
+      mountPath: /data
+      sizeGB: 5
+    envVars:
+      - key: DATA_DIR
+        value: /data
+      - key: ISO_SECRET_KEY
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
